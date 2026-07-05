@@ -139,6 +139,39 @@ p{margin-bottom:12px}a{color:var(--c-gold);text-decoration:none}
   <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">  <!-- /SI mandatory assets -->
 <style id="si-ai-agentic-style">
+
+
+/* SI sector examples styles start */
+.si-sector-examples,
+.si-sector-examples *{box-sizing:border-box}
+.si-sector-examples{position:relative;overflow:hidden;padding:clamp(56px,8vw,92px) 0;background:
+radial-gradient(circle at 14% 0%,rgba(45,212,191,.14),transparent 28%),
+linear-gradient(180deg,rgba(8,13,18,.96),rgba(13,18,24,.98));color:#f7f3e8}
+.si-sector-examples::before{content:"";position:absolute;inset:0;background-image:
+linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px),
+linear-gradient(180deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(180deg,rgba(0,0,0,.45),transparent 70%);pointer-events:none}
+.si-sector-wrap{position:relative;z-index:1;width:min(1120px,calc(100% - 32px));margin:0 auto}
+.si-sector-kicker{display:inline-flex;align-items:center;gap:8px;margin:0 0 12px;padding:7px 10px;border:1px solid rgba(212,175,55,.42);border-radius:999px;color:#e8c766;background:rgba(212,175,55,.08);font:700 11px/1.1 Inter,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.si-sector-title{max-width:900px;margin:0;color:#fff;font:800 clamp(28px,4vw,48px)/1.04 Inter,system-ui,sans-serif;letter-spacing:0}
+.si-sector-lead{max-width:860px;margin:18px 0 0;color:rgba(247,243,232,.78);font:400 clamp(16px,2vw,19px)/1.62 Inter,system-ui,sans-serif}
+.si-sector-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.si-sector-card{min-width:0;display:flex;flex-direction:column;gap:16px;padding:20px;border:1px solid rgba(255,255,255,.12);border-radius:8px;background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.035));box-shadow:0 22px 58px rgba(0,0,0,.28);overflow:hidden}
+.si-sector-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+.si-sector-badge{flex:0 0 auto;display:grid;place-items:center;width:38px;height:38px;border-radius:8px;border:1px solid rgba(45,212,191,.36);background:rgba(45,212,191,.11);color:#7ee7d8;font:800 14px/1 Inter,system-ui,sans-serif}
+.si-sector-card h3{margin:0;color:#fff;font:800 21px/1.15 Inter,system-ui,sans-serif;letter-spacing:0}
+.si-sector-tag{display:inline-flex;align-items:center;white-space:nowrap;border:1px solid rgba(212,175,55,.36);border-radius:999px;padding:6px 8px;color:#f1d680;background:rgba(212,175,55,.08);font:700 11px/1 Inter,system-ui,sans-serif}
+.si-sector-label{margin:0 0 6px;color:#e8c766;font:800 11px/1 Inter,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.si-sector-copy{margin:0;color:rgba(247,243,232,.82);font:400 15px/1.58 Inter,system-ui,sans-serif;overflow-wrap:anywhere}
+.si-sector-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.si-sector-step{position:relative;min-width:0;padding:12px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.1);background:rgba(2,6,12,.36);color:rgba(247,243,232,.86);font:700 13px/1.25 Inter,system-ui,sans-serif;text-align:center;overflow-wrap:anywhere}
+.si-sector-step span{display:block;margin-bottom:5px;color:#7ee7d8;font:800 10px/1 Inter,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.si-sector-outcome{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+.si-sector-outcome>div{min-width:0;padding:13px;border-radius:8px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.045)}
+.si-sector-note{margin-top:18px;padding:16px 18px;border:1px solid rgba(45,212,191,.25);border-radius:8px;background:rgba(45,212,191,.07);color:rgba(247,243,232,.82);font:700 14px/1.5 Inter,system-ui,sans-serif}
+@media (max-width:860px){.si-sector-grid{grid-template-columns:1fr}.si-sector-outcome{grid-template-columns:1fr}.si-sector-card{padding:18px}.si-sector-title{font-size:clamp(27px,8vw,40px)}}
+@media (max-width:560px){.si-sector-wrap{width:min(100% - 24px,1120px)}.si-sector-examples{padding:48px 0}.si-sector-card-head{display:grid;grid-template-columns:auto 1fr}.si-sector-tag{grid-column:1/-1;justify-content:center;white-space:normal;text-align:center}.si-sector-flow{grid-template-columns:1fr}.si-sector-step{text-align:left}.si-sector-card h3{font-size:20px}}
+/* SI sector examples styles end */
+
 /* SI solutions lab styles start */
 .skip-link:focus:not(:focus-visible){transform:translateY(-180%)!important}
 .si-solutions-lab{position:relative;z-index:2;margin:34px auto 48px;width:min(100% - 32px,1120px);border:1px solid rgba(226,192,116,.24);border-radius:8px;background:linear-gradient(135deg,rgba(9,13,18,.97),rgba(18,23,27,.95));box-shadow:0 26px 74px rgba(0,0,0,.32);overflow:hidden}
@@ -253,6 +286,123 @@ p{margin-bottom:12px}a{color:var(--c-gold);text-decoration:none}
   </div>
 </section>
 <!-- SI solutions lab end -->
+<!-- SI sector examples start -->
+<section class="si-sector-examples reveal" id="exemplos-praticos-por-segmento" aria-labelledby="sector-examples-title">
+  <div class="si-sector-wrap">
+    <p class="si-sector-kicker">Aplicações por segmento</p>
+    <h2 class="si-sector-title" id="sector-examples-title">Exemplos práticos: delegar com IA sem perder controle, prova e qualidade.</h2>
+    <p class="si-sector-lead">Delegação segura não é soltar tarefas para pessoas ou modelos de IA. É criar limites, critérios, evidências e escalonamento para que a entrega avance sem expor o negócio.</p>
+    <div class="si-sector-grid">
+<article class="si-sector-card">
+  <div class="si-sector-card-head">
+    <div class="si-sector-badge" aria-hidden="true">JU</div>
+    <div><h3>Minuta com revisão proporcional ao risco</h3></div>
+    <span class="si-sector-tag">Jurídico</span>
+  </div>
+  <div>
+    <p class="si-sector-label">Cena real</p>
+    <p class="si-sector-copy">Estagiários e IA ajudam em peças, contratos e respostas, mas o escritório precisa evitar erro invisível e versão sem fonte.</p>
+  </div>
+  <div class="si-sector-flow" aria-label="Fluxo visual com IA">
+    <div class="si-sector-step"><span>Entrada</span>Pedido e documentos</div>
+    <div class="si-sector-step"><span>Agente</span>Agente prepara minuta, fontes e riscos</div>
+    <div class="si-sector-step"><span>Resultado</span>Advogado revisa por nível de criticidade</div>
+  </div>
+  <div class="si-sector-outcome">
+    <div>
+      <p class="si-sector-label">Ganho tangível</p>
+      <p class="si-sector-copy">Mais velocidade sem transformar o advogado em corretor manual de tudo que a IA produz.</p>
+    </div>
+    <div>
+      <p class="si-sector-label">Piloto recomendado</p>
+      <p class="si-sector-copy">Esteira de minutas com checklist, fonte, versão, risco e revisão obrigatória por faixa.</p>
+    </div>
+  </div>
+</article>
+<article class="si-sector-card">
+  <div class="si-sector-card-head">
+    <div class="si-sector-badge" aria-hidden="true">CO</div>
+    <div><h3>Classificação de documentos com trilha</h3></div>
+    <span class="si-sector-tag">Contabilidade</span>
+  </div>
+  <div>
+    <p class="si-sector-label">Cena real</p>
+    <p class="si-sector-copy">Auxiliares classificam notas, comprovantes e solicitações, mas erros pequenos podem gerar multa ou fechamento incorreto.</p>
+  </div>
+  <div class="si-sector-flow" aria-label="Fluxo visual com IA">
+    <div class="si-sector-step"><span>Entrada</span>Documentos do cliente</div>
+    <div class="si-sector-step"><span>Agente</span>Agente classifica e aponta dúvida</div>
+    <div class="si-sector-step"><span>Resultado</span>Humano valida exceções e amostras</div>
+  </div>
+  <div class="si-sector-outcome">
+    <div>
+      <p class="si-sector-label">Ganho tangível</p>
+      <p class="si-sector-copy">Menos erro repetitivo e mais confiança para escalar rotinas sem depender de conferência total.</p>
+    </div>
+    <div>
+      <p class="si-sector-label">Piloto recomendado</p>
+      <p class="si-sector-copy">Triagem documental com confiança, amostragem e fila de exceções.</p>
+    </div>
+  </div>
+</article>
+<article class="si-sector-card">
+  <div class="si-sector-card-head">
+    <div class="si-sector-badge" aria-hidden="true">IM</div>
+    <div><h3>Documentação de locação sem idas e vindas</h3></div>
+    <span class="si-sector-tag">Imobiliária</span>
+  </div>
+  <div>
+    <p class="si-sector-label">Cena real</p>
+    <p class="si-sector-copy">Assistentes cobram documentos, conferem campos e respondem dúvidas, mas pendências voltam várias vezes para o corretor.</p>
+  </div>
+  <div class="si-sector-flow" aria-label="Fluxo visual com IA">
+    <div class="si-sector-step"><span>Entrada</span>Ficha e documentos</div>
+    <div class="si-sector-step"><span>Agente</span>Agente confere checklist e inconsistências</div>
+    <div class="si-sector-step"><span>Resultado</span>Aprovação humana nas exceções</div>
+  </div>
+  <div class="si-sector-outcome">
+    <div>
+      <p class="si-sector-label">Ganho tangível</p>
+      <p class="si-sector-copy">Menos retrabalho, melhor experiência do cliente e mais previsibilidade até contrato.</p>
+    </div>
+    <div>
+      <p class="si-sector-label">Piloto recomendado</p>
+      <p class="si-sector-copy">Checklist inteligente de locação, compra e vistoria com regras de bloqueio.</p>
+    </div>
+  </div>
+</article>
+<article class="si-sector-card">
+  <div class="si-sector-card-head">
+    <div class="si-sector-badge" aria-hidden="true">SA</div>
+    <div><h3>Orientação de recepção com limites claros</h3></div>
+    <span class="si-sector-tag">Saúde</span>
+  </div>
+  <div>
+    <p class="si-sector-label">Cena real</p>
+    <p class="si-sector-copy">A recepção precisa orientar preparo, documentos e convênio sem dar informação clínica indevida ou prometer o que não controla.</p>
+  </div>
+  <div class="si-sector-flow" aria-label="Fluxo visual com IA">
+    <div class="si-sector-step"><span>Entrada</span>Pergunta do paciente</div>
+    <div class="si-sector-step"><span>Agente</span>Agente responde dentro de protocolos aprovados</div>
+    <div class="si-sector-step"><span>Resultado</span>Escala dúvida clínica ou sensível</div>
+  </div>
+  <div class="si-sector-outcome">
+    <div>
+      <p class="si-sector-label">Ganho tangível</p>
+      <p class="si-sector-copy">Atendimento mais consistente e menor risco de orientação inadequada.</p>
+    </div>
+    <div>
+      <p class="si-sector-label">Piloto recomendado</p>
+      <p class="si-sector-copy">Base de respostas autorizadas com registro, versionamento e escalonamento.</p>
+    </div>
+  </div>
+</article>
+    </div>
+    <div class="si-sector-note">A tese é simples: quanto maior o risco, mais clara precisa ser a regra de entrada, revisão, prova e responsabilização.</div>
+  </div>
+</section>
+<!-- SI sector examples end -->
+
 <div id="prog"></div><div class="noise-overlay" aria-hidden="true"></div><div class="vprog" id="vprog" aria-hidden="true"><div class="vprog-dot" data-section="cena-1" title="Cena 1"></div><div class="vprog-line"></div><div class="vprog-dot" data-section="cena-2" title="Cena 2"></div><div class="vprog-line"></div><div class="vprog-dot" data-section="cena-3" title="Cena 3"></div><div class="vprog-line"></div><div class="vprog-dot" data-section="cena-4" title="Cena 4"></div><div class="vprog-line"></div><div class="vprog-dot" data-section="cena-5" title="Cena 5"></div><div class="vprog-line"></div><div class="vprog-dot" data-section="cena-6" title="Cena 6"></div><div class="vprog-line"></div><div class="vprog-dot" data-section="cena-7" title="Cena 7"></div><div class="vprog-line"></div><div class="vprog-dot" data-section="cena-8" title="Cena 8"></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"><div class="toast-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span id="toastMsg"></span></div>
 
@@ -631,10 +781,10 @@ p{margin-bottom:12px}a{color:var(--c-gold);text-decoration:none}
 
 
 <section class="expert-section" id="especialista"><div class="wrap"><div class="expert-card">
-<div class="expert-photo" style="background:url("marcilio-especialista.png") center/cover no-repeat" role="img" aria-label="Marcílio Guedes Drummond"></div>
+<div class="expert-photo" style="background:url('marcilio-especialista.png') center/cover no-repeat" role="img" aria-label="Marcílio Guedes Drummond"></div>
 <div class="expert-info"><div class="sec-sup">Conheça o especialista</div><h2>Marcílio Guedes Drummond</h2><p class="expert-bio"><strong>CEO e fundador da Super Inteligênc[IA]</strong>, advogado e empresário com atuação em IA aplicada, automação estratégica e gestão para advogados, empreendedores e prestadores de serviço.</p><p class="expert-bio">Autor de livros sobre Inteligência Artificial e Direito, mentor do Sebrae Nacional e criador de uma metodologia que trata IA como infraestrutura de negócio, não como improviso operacional.</p>
 <div class="expert-tags"><span class="expert-tag">Advogado & Empresário</span><span class="expert-tag">Design de Serviços e Produtos pelo MIT</span><span class="expert-tag">Reconhecido pela FGV</span><span class="expert-tag">Mentor Sebrae Nacional</span><span class="expert-tag">IA aplicada à gestão</span></div>
-<div class="expert-stats"><span class="expert-stat">+460k audiência</span><span class="expert-stat">+170k no YouTube</span><span class="expert-stat">+100k clientes</span><span class="expert-stat">14 livros publicados</span><span class="expert-stat">+R$ 1,5 bi em valor gerado</span></div>
+<div class="expert-stats"><span class="expert-stat">+460k audiência</span><span class="expert-stat">+190k no YouTube</span><span class="expert-stat">+100k clientes</span><span class="expert-stat">14 livros publicados</span><span class="expert-stat">+R$ 1,5 bi em valor gerado</span></div>
 </div></div></div></section>
 
 <button class="scroll-top" id="scrollTop" aria-label="Voltar ao topo"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
@@ -668,9 +818,7 @@ p{margin-bottom:12px}a{color:var(--c-gold);text-decoration:none}
   window.addEventListener('scroll', function(){ if(vprog) vprog.classList.toggle('show', window.scrollY>400); }, {passive:true});
   $$('.faq-item').forEach(function(item){ var q=item.querySelector('.faq-q'); q.addEventListener('click', function(){ $$('.faq-item.open').forEach(function(i){ if(i!==item){ i.classList.remove('open'); var a=i.querySelector('.faq-a'); if(a) a.style.maxHeight='0'; }}); item.classList.toggle('open'); var a=item.querySelector('.faq-a'); if(item.classList.contains('open')){ a.style.maxHeight=a.scrollHeight+50+'px'; } else { a.style.maxHeight='0'; } }); });
   var toastTimer=null; window.showToast=function(msg){ var t=$('#toast'), m=$('#toastMsg'); if(!t||!m) return; m.textContent=msg; t.classList.add('show'); clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.classList.remove('show')},3200); };
-  var milestones=[{pct:25,msg:'25% concluído — a dor real ficou clara',fired:false},{pct:50,msg:'50% concluído — as travas já estão no mapa',fired:false},{pct:75,msg:'75% concluído — Agentes IA com governança',fired:false},{pct:100,msg:'100% — delegação no escuro superada',fired:false}];
-  window.addEventListener('scroll', function(){ var h=document.body.scrollHeight-window.innerHeight; if(h<=0) return; var pct=Math.round(window.scrollY/h*100); milestones.forEach(function(m){ if(!m.fired && pct>=m.pct){ m.fired=true; showToast(m.msg); } }); }, {passive:true});
-  $$('.tool-btn,.btn-primary,.toc-pill').forEach(function(btn){ btn.classList.add('ripple-wrap'); btn.addEventListener('click', function(e){ var rect=this.getBoundingClientRect(); var ripple=document.createElement('span'); ripple.className='ripple'; var size=Math.max(rect.width,rect.height); ripple.style.width=ripple.style.height=size+'px'; ripple.style.left=(e.clientX-rect.left-size/2)+'px'; ripple.style.top=(e.clientY-rect.top-size/2)+'px'; this.appendChild(ripple); setTimeout(function(){ripple.remove()},600); }); });
+$$('.tool-btn,.btn-primary,.toc-pill').forEach(function(btn){ btn.classList.add('ripple-wrap'); btn.addEventListener('click', function(e){ var rect=this.getBoundingClientRect(); var ripple=document.createElement('span'); ripple.className='ripple'; var size=Math.max(rect.width,rect.height); ripple.style.width=ripple.style.height=size+'px'; ripple.style.left=(e.clientX-rect.left-size/2)+'px'; ripple.style.top=(e.clientY-rect.top-size/2)+'px'; this.appendChild(ripple); setTimeout(function(){ripple.remove()},600); }); });
   window.calcDelegação=function(){
     var nome=($('#tarefaNome')||{}).value || 'tarefa crítica';
     var volume=Number(($('#volume')||{}).value||1), risco=Number(($('#risco')||{}).value||1), critério=Number(($('#critério')||{}).value||1), prova=Number(($('#prova')||{}).value||1), cliente=Number(($('#cliente')||{}).value||1);
